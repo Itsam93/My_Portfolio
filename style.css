@@ -460,22 +460,35 @@ form {
   .contact-section .group {
     flex-direction: column;
   }
+}
 
-  @media (max-width: 540px) {
-    .skills-section .cells .cell {
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      gap: 3px;
-      width: 50px;
-      padding: 5px 10px;
-      border: 1.5px solid #d3d3d3;
-      border-radius: 5px;
-      margin: 10px;
-    }
-    .cells span {
-      display: none;
-    }
+@media (max-width: 540px) {
+  .skills-section .cells .cell {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3px;
+    width: 50px;
+    padding: 5px 10px;
+    border: 1.5px solid #d3d3d3;
+    border-radius: 5px;
+    margin: 10px;
+  }
+  .cells span {
+    display: none;
+  }
+
+  .picture {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .hero .picture img {
+    width: 250px;
+    border-radius: 50%;
+    /* margin: auto; */
+    height: auto;
   }
 }
 
@@ -505,10 +518,8 @@ form {
   }
 
   .hero .picture {
-    flex: 2;
-    display: flex;
-    justify-content: right;
-    width: 250px;
+    justify-content: center;
+    margin: auto;
     transform: translateX(30px);
     animation: left ease-in 0.7s;
   }
